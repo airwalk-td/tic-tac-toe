@@ -2,12 +2,25 @@
 
 ## Was ist das?
 
-**Tic Tac Toe: Sonne vs. Regenbogen** ist ein farbenfrohes, animationreiches Tic-Tac-Toe-Spiel für den Browser. Es unterstützt zwei Spielmodi und ermöglicht es, die Spieler-Symbole (Emojis) individuell auszuwählen.
+**Tic Tac Toe: Sonne vs. Regenbogen** ist ein farbenfrohes Tic-Tac-Toe-Spiel für den Browser mit animierten Wolken und austauschbaren Emojis. Neu: Ein interaktives **Tutorial** erklärt dir die bestenStrategien!
 
 ## Spielmodi
 
 - **Zwei Spieler gegeneinander (PvP):** Zwei Personen spielen auf einem Gerät abwechselnd.
 - **Gegen den Computer (Cpu):** Du spielst gegen einen Computergegner.
+
+## Tutorial
+
+Klicke im Startmenü auf **„📚 Tutorial"**, um eine Schritt-für-Schritt-Anleitung zu den besten Strategien zu erhalten:
+
+1. **Grundregeln** – Wie gewinnt man?
+2. **Optimaler erster Zug** – Warum die Mitte so stark ist
+3. **Verteidigung** – Wann und wie man blockt
+4. **Angriff** – Wie man eigene Reihen zum Gewinnen nutzt
+5. **Doppelangriff (Fork)** – Die fortgeschrittene Strategie
+6. **Unentschieden erzwingen** – Wie man nie verliert
+
+Jeder Schritt zeigt ein Beispielbrett und eine Erklärung. Nutze die Buttons **„Zurück"** und **„Weiter"** zum Navigieren.
 
 ## Wie spielt man?
 
@@ -23,6 +36,7 @@
 
 ## Features
 
+- **📚 Interaktives Tutorial** mit 6 Schritten zu optimalen Strategien
 - **Animierte Wolken** im Hintergrund für eine sommerliche Atmosphäre.
 - **Emojis auswählen:** Wähle aus 16 vorgegebenen Emojis oder gib ein eigenes ein.
 - **Einstellungen werden gespeichert** im Browser (localStorage), sodass deine Auswahl beim nächsten Öffnen erhalten bleibt.
