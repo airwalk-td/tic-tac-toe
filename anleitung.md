@@ -2,7 +2,16 @@
 
 ## Was ist das?
 
-**Tic Tac Toe: Sonne vs. Regenbogen** ist ein farbenfrohes Tic-Tac-Toe-Spiel für den Browser mit animierten Wolken und austauschbaren Emojis. Neu: Ein interaktives **Tutorial** erklärt dir die bestenStrategien!
+**Tic Tac Toe: Sonne vs. Regenbogen** ist ein farbenfrohes Tic-Tac-Toe-Spiel für den Browser mit animierten Wolken, austauschbaren Emojis und interaktivem Tutorial.
+
+## Dateistruktur
+
+| Datei | Zweck |
+|-------|-------|
+| `index.html` | HTML-Struktur und Seitenelemente |
+| `style.css` | Design, Farben, Animationen |
+| `script.js` | Spiellogik, KI und Tutorial |
+| `anleitung.md` | Diese Anleitung |
 
 ## Spielmodi
 
@@ -24,7 +33,7 @@ Jeder Schritt zeigt ein Beispielbrett und eine Erklärung. Nutze die Buttons **�
 
 ## Wie spielt man?
 
-1. **Datei öffnen:** Öffne `tic-tac-toe-sonne-regenbogen.html` in einem Webbrowser.
+1. **Datei öffnen:** Öffne `index.html` in einem Webbrowser.
 2. **Einstellungen vornehmen:**
    - Wähle den **Spielmodus** (Zwei Spieler oder gegen Computer).
    - Wähle für **Spieler 1** und **Spieler 2** jeweils ein Emoji aus der Auswahl oder gib ein eigenes Emoji ein.
@@ -44,7 +53,7 @@ Jeder Schritt zeigt ein Beispielbrett und eine Erklärung. Nutze die Buttons **�
 
 ## Technische Details
 
-- **Datei:** `tic-tac-toe-sonne-regenbogen.html`
-- **Technologie:** Reines HTML, CSS und JavaScript (keine Abhängigkeiten)
+- **Technologie:** Reines HTML, CSS und JavaScript (keine Abhängigkeiten, kein Build-Schritt)
 - **Speicherung:** Einstellungen werden im `localStorage` des Browsers gespeichert
 - **Design:** Gradient-Hintergrund (Himmelblau), Comic-Sans-Schrift, animierte Wolken
+- **GitHub Pages:** Direkt unter `https://airwalk-td.github.io/tic-tac-toe/` erreichbar

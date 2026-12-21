@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe: Sonne vs. Regenbogen</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="settings-screen">
+  <h1>☀️ Tic Tac Toe 🌈</h1>
+  <div class="panel">
+    <h2>Spielmodus</h2>
+    <label class="mode-option">
+      <input type="radio" name="mode" value="pvp"> Zwei Spieler gegeneinander
+    </label>
+    <label class="mode-option">
+      <input type="radio" name="mode" value="cpu"> Gegen den Computer
+    </label>
+
+    <h2>Spieler 1</h2>
+    <div class="picked" id="picked1">☀️</div>
+    <div class="emoji-grid" id="grid1"></div>
+    <input class="custom-emoji" id="custom1" maxlength="8" placeholder="Eigenes Emoji eingeben">
+
+    <h2>Spieler 2</h2>
+    <div class="picked" id="picked2">🌈</div>
+    <div class="emoji-grid" id="grid2"></div>
+    <input class="custom-emoji" id="custom2" maxlength="8" placeholder="Eigenes Emoji eingeben">
+
+    <div id="settings-msg"></div>
+    <button class="btn" id="start-btn">Spiel starten</button>
+    <button class="btn" id="tutorial-btn">📚 Tutorial</button>
+  </div>
+</div>
+
+<div id="game-screen" class="hidden">
+  <div id="status"></div>
+  <div id="board"></div>
+  <div class="btn-row">
+    <button id="reset">Neues Spiel</button>
+    <button id="settings-btn">⚙️ Einstellungen</button>
+  </div>
+</div>
+
+<div id="tutorial-screen" class="hidden">
+  <h1>📚 Tic Tac Toe Tutorial</h1>
+  <div class="panel">
+    <div id="tutorial-content"></div>
+    <div class="tutorial-nav">
+      <button id="tutorial-prev">← Zurück</button>
+      <button id="tutorial-next">Weiter →</button>
+      <button id="tutorial-exit">Zum Menü</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
